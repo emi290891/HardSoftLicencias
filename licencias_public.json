@@ -131,6 +131,17 @@
       "FechaVencimiento": null,
       "Firma": "72AB479C6097C9B754655CF9EADD75F4238C888DDDA3B9346AD26760EAFFC826",
       "Activa": true
+    },
+    {
+      "Id": "41f96c8e",
+      "Programa": "FacturadorLite",
+      "Cliente": "mi pcc",
+      "MachineId": "75C9E16DB4F012C5",
+      "Tipo": "Vitalicia",
+      "FechaCreacion": "2026-12-02T11:49:43.875784",
+      "FechaVencimiento": null,
+      "Firma": "BE4745DD065808FC12C490DEFDBB0431CCCF8B4E7854931832CEC2800F6E261C",
+      "Activa": true
     }
   ]
 }
