@@ -67,17 +67,6 @@
       "Activa": true
     },
     {
-      "Id": "0adbc15c",
-      "Programa": "FacturadorLite",
-      "Cliente": "MI NOTEBOOK",
-      "MachineId": "556828D76A9DE738",
-      "Tipo": "Vitalicia",
-      "FechaCreacion": "2026-10-24T21:42:38.621086",
-      "FechaVencimiento": null,
-      "Firma": "7CEFAEA6CAEE9B4C9A322F171E803A43BF37B54B23E0876352057234452F9955",
-      "Activa": true
-    },
-    {
       "Id": "f815ea2b",
       "Programa": "CuentaFacil",
       "Cliente": "MI NOTEBOOK",
