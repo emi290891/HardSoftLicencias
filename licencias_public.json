@@ -111,17 +111,6 @@
       "Activa": true
     },
     {
-      "Id": "2a87df64",
-      "Programa": "FacturadorPro",
-      "Cliente": "mi noteeee",
-      "MachineId": "75C9E16DB4F012C5",
-      "Tipo": "Vitalicia",
-      "FechaCreacion": "2026-11-14T20:32:36.378447",
-      "FechaVencimiento": null,
-      "Firma": "7C0F8B9D4ADAB57188CE94A99515D8FDC07574FC57914D01BE2617DDEDD8058D",
-      "Activa": true
-    },
-    {
       "Id": "fb41e332",
       "Programa": "CuentaFacil",
       "Cliente": "MI PC MSI",
