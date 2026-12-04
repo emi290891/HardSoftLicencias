@@ -54,6 +54,17 @@
       "FechaVencimiento": null,
       "Firma": "47B4219874C6FD6B973A668251EDAA8A8A37A878E5320A9DFF3BC36597E2D1AA",
       "Activa": true
+    },
+    {
+      "Id": "b67b538e",
+      "Programa": "StockSimple",
+      "Cliente": "MI PC MSI",
+      "MachineId": "75C9E16DB4F012C5",
+      "Tipo": "Vitalicia",
+      "FechaCreacion": "2026-12-04T15:44:14.534183",
+      "FechaVencimiento": null,
+      "Firma": "9BAA1F862B84F463215862AD58F182DFF5392A1B92AFA8CB4B243B7ABD6490AC",
+      "Activa": true
     }
   ]
 }
