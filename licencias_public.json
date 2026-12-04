@@ -56,6 +56,17 @@
       "Activa": true
     },
     {
+      "Id": "766f0201",
+      "Programa": "FacturadorPro",
+      "Cliente": "EMILIANO RAFFIN ASUS",
+      "MachineId": "8A6B898299F088AF",
+      "Tipo": "Vitalicia",
+      "FechaCreacion": "2026-09-07T00:52:09.504397",
+      "FechaVencimiento": "2027-12-04T01:27:47.015824",
+      "Firma": "7DCF4F31729441E964434F114C4B82CAE00FE58B64FBC26532D2596E8D00F57A",
+      "Activa": true
+    },
+    {
       "Id": "d47f6027",
       "Programa": "VentaFacil",
       "Cliente": "EMILIANO RAFFIN ASUS",
