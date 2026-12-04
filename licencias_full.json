@@ -1,17 +1,6 @@
 {
   "licencias": [
     {
-      "Id": "43de1a33",
-      "Programa": "StockSimple",
-      "Cliente": "Emiliano Raffin MI PC",
-      "MachineId": "64F3C891ADACA7D3",
-      "Tipo": "Vitalicia",
-      "FechaCreacion": "2026-08-15T04:04:04.519286",
-      "FechaVencimiento": null,
-      "Firma": "79B7E093F2BE2657B92E17E0D7A446AB278164800ADE95BB596DBDC0610FE56B",
-      "Activa": true
-    },
-    {
       "Id": "db0c18c3",
       "Programa": "FacturadorLite",
       "Cliente": "ELIANA RAFFIN",
