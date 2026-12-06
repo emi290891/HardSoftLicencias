@@ -32,17 +32,6 @@
       "FechaVencimiento": null,
       "Firma": "E7472651D748D17199AAF18922A24C3D652A0694F8A2813003D183B6AA134844",
       "Activa": true
-    },
-    {
-      "Id": "fb41e332",
-      "Programa": "CuentaFacil",
-      "Cliente": "MI PC MSI",
-      "MachineId": "75C9E16DB4F012C5",
-      "Tipo": "Vitalicia",
-      "FechaCreacion": "2026-11-24T12:09:27.881777",
-      "FechaVencimiento": null,
-      "Firma": "72AB479C6097C9B754655CF9EADD75F4238C888DDDA3B9346AD26760EAFFC826",
-      "Activa": true
     }
   ]
 }
