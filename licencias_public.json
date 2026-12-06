@@ -43,17 +43,6 @@
       "FechaVencimiento": null,
       "Firma": "72AB479C6097C9B754655CF9EADD75F4238C888DDDA3B9346AD26760EAFFC826",
       "Activa": true
-    },
-    {
-      "Id": "f376de91",
-      "Programa": "VentaFacil",
-      "Cliente": "MI PC MSI",
-      "MachineId": "75C9E16DB4F012C5",
-      "Tipo": "Vitalicia",
-      "FechaCreacion": "2026-12-04T15:43:44.269779",
-      "FechaVencimiento": null,
-      "Firma": "47B4219874C6FD6B973A668251EDAA8A8A37A878E5320A9DFF3BC36597E2D1AA",
-      "Activa": true
     }
   ]
 }
