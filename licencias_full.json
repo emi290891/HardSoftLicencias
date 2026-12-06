@@ -65,6 +65,17 @@
       "FechaVencimiento": null,
       "Firma": "08CCEA1CD03B766753DCAF9FF3D995B1AD1B529E2BA335B75AEF41DCCEC73AE0",
       "Activa": true
+    },
+    {
+      "Id": "1cfdcee9",
+      "Programa": "VentaFacil",
+      "Cliente": "MI PC MSI",
+      "MachineId": "78193844CF93FFD2",
+      "Tipo": "Vitalicia",
+      "FechaCreacion": "2026-12-06T04:17:14.737186",
+      "FechaVencimiento": null,
+      "Firma": "1AFEB6703752D2914972D776320A147714CDB38201CE598B70747A560792C192",
+      "Activa": true
     }
   ]
 }
