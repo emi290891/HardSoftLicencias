@@ -109,6 +109,17 @@
       "FechaVencimiento": null,
       "Firma": "8718A3F963B3928814970E91587828E37D8A15AD2CA300BF10C2439C40D2D6D0",
       "Activa": true
+    },
+    {
+      "Id": "e95065a7",
+      "Programa": "FacturadorPro",
+      "Cliente": "MI NOTE ASUS",
+      "MachineId": "75C9E16DB4F012C5",
+      "Tipo": "Vitalicia",
+      "FechaCreacion": "2026-12-11T12:24:00.306391",
+      "FechaVencimiento": null,
+      "Firma": "EE50E9B734C5E0CAC4820962EF4DCE29E04F561AE524A22C16C274446E8607C1",
+      "Activa": true
     }
   ]
 }
