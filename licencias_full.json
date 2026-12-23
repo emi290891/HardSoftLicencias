@@ -54,6 +54,17 @@
       "FechaVencimiento": null,
       "Firma": "72AB479C6097C9B754655CF9EADD75F4238C888DDDA3B9346AD26760EAFFC826",
       "Activa": true
+    },
+    {
+      "Id": "01eeb9a4",
+      "Programa": "FacturadorPro",
+      "Cliente": "MI PC MSI",
+      "MachineId": "75C9E16DB4F012C5",
+      "Tipo": "Vitalicia",
+      "FechaCreacion": "2026-12-23T01:55:53.987255",
+      "FechaVencimiento": null,
+      "Firma": "4EEFEDD4CECB4F2789827C3B14CD0C113DC6AE6F865CA066437A8F9AF1132A3A",
+      "Activa": true
     }
   ]
 }
