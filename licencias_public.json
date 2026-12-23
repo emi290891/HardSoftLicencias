@@ -34,17 +34,6 @@
       "Activa": true
     },
     {
-      "Id": "e87900a8",
-      "Programa": "FacturadorLite",
-      "Cliente": "MI PC MSI",
-      "MachineId": "78193844CF93FFD2",
-      "Tipo": "Vitalicia",
-      "FechaCreacion": "2026-12-06T04:16:06.552414",
-      "FechaVencimiento": null,
-      "Firma": "7C3A5AB71BD720F23E3ADA5762D6EED67150FD44391EAC988F58568C9077D74A",
-      "Activa": true
-    },
-    {
       "Id": "af7c0c20",
       "Programa": "FacturadorPro",
       "Cliente": "MI PC MSI",
