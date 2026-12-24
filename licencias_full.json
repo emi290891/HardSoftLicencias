@@ -64,7 +64,9 @@
       "FechaCreacion": "2026-12-23T01:55:53.987255",
       "FechaVencimiento": null,
       "Firma": "4EEFEDD4CECB4F2789827C3B14CD0C113DC6AE6F865CA066437A8F9AF1132A3A",
-      "Activa": true
+      "Activa": true,
+      "AlmacenamientoNube": true,
+      "FirmaNube": "6D1784434E5FAA0BDB5238B72CEB6A586528694702D3CEECE6EEAC69971166DA"
     }
   ]
 }
