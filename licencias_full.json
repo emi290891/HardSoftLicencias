@@ -67,6 +67,19 @@
       "Activa": true,
       "AlmacenamientoNube": false,
       "FirmaNube": "7F0571F473730B738803FEC37EBA278DAA3075C285B9FAF82B2B1EC6F5DF4B05"
+    },
+    {
+      "Id": "ba10fe2b",
+      "Programa": "FacturadorPro",
+      "Cliente": "MI NOTEBOOK",
+      "MachineId": "556828D76A9DE738",
+      "Tipo": "Vitalicia",
+      "FechaCreacion": "2026-12-24T13:43:53.142734",
+      "FechaVencimiento": null,
+      "Firma": "02C6B6B8E3C477A900AA71B3565B786840DA5CE02CA1C99A7C5A51707FD16A33",
+      "AlmacenamientoNube": true,
+      "FirmaNube": "2073C885E9417089A54F7DE60FD463D6FE91A999EE38F7D550B6F5210327DBFF",
+      "Activa": true
     }
   ]
 }
